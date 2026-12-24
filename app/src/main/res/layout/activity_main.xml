@@ -1,19 +1,59 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainLayout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
+    android:fillViewport="true"
+    android:background="#FFFFFF">
 
-    <TextView
-        android:layout_width="wrap_content"
+    <LinearLayout
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="תרגיל תיבות דו-שיח (AlertDialog)"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnMsgOnly"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. הודעה בלבד"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnMsgIcon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. הודעה עם איור"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnMsgIconClose"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. הודעה עם איור ולחצן סגירה"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnColorTwoBtns"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="4. החלפת רקע (2 לחצנים)"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnColorThreeBtns"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="5. החלפת רקע (3 לחצנים)" />
+
+    </LinearLayout>
+</ScrollView>
