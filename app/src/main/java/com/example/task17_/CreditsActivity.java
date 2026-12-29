@@ -9,7 +9,7 @@ import android.widget.Button;
 /**
  * מסך קרדיטים המציג מידע על מפתחת האפליקציה ומאפשר חזרה למסך הראשי.
  *
- * @author YourName
+ * @author ניצן דמרי
  * @version 1.0
  */
 public class CreditsActivity extends AppCompatActivity {

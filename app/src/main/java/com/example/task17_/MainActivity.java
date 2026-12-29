@@ -20,7 +20,7 @@ import java.util.Random;
  * פעילות ראשית המציגה חמישה לחצנים לפתיחת תיבות דו-שיח (AlertDialog) מסוגים שונים,
  * כולל תפריט כללי למעבר למסך קרדיטים ושמירת צבע הרקע בסיבוב המסך.
  *
- * @author YourName
+ * @author ניצן דמרי
  * @version 1.0
  */
 public class MainActivity extends AppCompatActivity {
@@ -92,7 +92,7 @@ public class MainActivity extends AppCompatActivity {
     }
 
     /**
-     * שמירת צבע הרקע הנוכחי לפני סיבוב המסך (עמידות אופקי/אנכי).
+     * שמירת צבע הרקע הנוכחי לפני סיבוב המסך.
      *
      * @param outState האובייקט שאליו נשמר המידע.
      */
@@ -103,7 +103,7 @@ public class MainActivity extends AppCompatActivity {
     }
 
     /**
-     * ניפוח התפריט הכללי מתוך תיקיית menu.
+     * יצירת התפריט הנשלף הכללי מתוך קובץ ה-XML שבתיקיית res/menu.
      *
      * @param menu התפריט שמוצג בחלק העליון של המסך.
      * @return true להצגת התפריט.
@@ -111,11 +111,11 @@ public class MainActivity extends AppCompatActivity {
     @Override
     public boolean onCreateOptionsMenu(Menu menu) {
         getMenuInflater().inflate(R.menu.main_menu, menu);
-        return true;
+        return super.onCreateOptionsMenu(menu);
     }
 
     /**
-     * טיפול בבחירת פריט מתוך התפריט הכללי ומעבר למסך קרדיטים.
+     * טיפול בבחירת פריט מתוך התפריט הנשלף ומעבר למסך קרדיטים.
      *
      * @param item הפריט שנבחר בתפריט.
      * @return true אם הפריט טופל, אחרת קריאה למחלקת האב.

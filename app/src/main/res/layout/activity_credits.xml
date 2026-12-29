@@ -15,17 +15,17 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="קרדיטים"
-            android:textSize="28sp"
+            android:textSize="32sp"
             android:textStyle="bold"
             android:layout_marginBottom="16dp" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="פותח במסגרת שיעור מדעי המחשב / אנדרואיד\nכיתה י&quot;א"
-            android:textSize="18sp"
+            android:text="מאת ניצן דמרי\nכיתה י&quot;א"
+            android:textSize="22sp"
             android:gravity="center"
-            android:layout_marginBottom="24dp" />
+            android:layout_marginBottom="32dp" />
 
         <Button
             android:id="@+id/btnBack"
